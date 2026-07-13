@@ -9,6 +9,7 @@ book:
       url: https://jivg.org
       affiliation: "Instituto Politécnico Nacional"
   date: today
+  site-url: https://irvingvasquez.github.io/libro_redes_neuronales/
   chapters:
     - index.qmd
     - about.qmd
