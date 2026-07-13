@@ -1,0 +1,47 @@
+# Acordeón de aprendizaje
+
+**Errores:**
+
+- Error residual $$
+
+e = (y-\hat{y})$$
+
+- Suma de los cuadrados de los errores $$
+
+\texttt{SSE} = \sum_{i=1}^{m} (y^i - \hat{y}^i)^2$$
+
+- Error cuadrático medio $$
+
+\text{MSE} = \frac{1}{m} \sum_{i=1}^{m} (y^i - \hat{y}^i)^2$$
+
+**Regla de aprendizaje de Rosenblatt:** $$
+
+W^{t+1} = W^{t} + \eta (y - \hat{y}) X$$
+
+**Descenso por gradiente:**
+
+Descenso por gradiente general: $$
+
+W^{t+1} = W^{t} - \eta \frac{dE}{dW}$$
+
+Método de incrementos. Si usamos MSE entonces podemos simplificar a:
+
+- término de error: $$
+
+\delta= (y-\hat{y})f' (h)$$
+
+- incremento por peso: $$
+
+\Delta w_i= \eta \delta x_i$$
+
+- actualización: $$
+
+w_i = w_i + \Delta w_i$$
+
+**Derivadas de las funciones de activación:** $$
+
+\sigma'(x) = \sigma(x) \cdot (1 - \sigma(x))$$ $$
+
+\tanh'(x) = 1 - \tanh^2(x)$$ **Retropropagación:** Término de error en una capa oculta: $$
+
+\delta_i = \sum_o w_{i+1,o} \delta_{i+1,o} f'(h_i)$$ **Hiperparámetros:** tasa de aprendizaje ($\eta$), número máximo de épocas ($T$)

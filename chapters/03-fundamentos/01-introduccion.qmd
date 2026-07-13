@@ -1,0 +1,15 @@
+# Introducción
+
+Este capítulo está diseñado para guiarlos a través de los conceptos fundamentales y las estructuras que forman la base de las redes neuronales modernas. Al desentrañar estos elementos, adquirirán no solo una comprensión teórica, sino también práctica de cómo funcionan estas redes y cómo se pueden aplicar para resolver problemas complejos.
+
+Comenzaremos nuestra exploración con el perceptrón, el bloque de construcción más básico de una red neuronal. Aquí, se sumergirán en la comprensión de los pesos y la combinación lineal, elementos esenciales que permiten a una red procesar y aprender de los datos de entrada. También abordaremos las funciones de activación, un componente crucial que añade la capacidad de modelar decisiones no lineales y complejas.
+
+A continuación, avanzaremos hacia redes con varias salidas, explorando cómo se pueden construir para realizar tareas múltiples simultáneamente. Esta sección proporcionará una visión más profunda de cómo las redes neuronales pueden ser versátiles y potentes en el manejo de una variedad de desafíos en el procesamiento de datos.
+
+Profundizaremos aún más en el tema al discutir las redes de varias capas. Estas estructuras más complejas permiten abordar problemas que una neurona simple no puede manejar, abriendo un mundo de posibilidades en términos de modelado y capacidad de predicción.
+
+Finalmente, llegaremos al perceptrón multicapa, una forma de red neuronal que combina múltiples capas de perceptrones para formar una arquitectura capaz de aprender y modelar relaciones extremadamente complejas en los datos. Esta sección será crucial para entender cómo las redes neuronales se han convertido en una herramienta tan poderosa en el campo de la inteligencia artificial.
+
+Cada tema está acompañado de ejercicios matemáticos detallados y ejemplos de programación en Python utilizando NumPy. Estos ejercicios están diseñados para solidificar su comprensión teórica y mejorar sus habilidades prácticas. Mediante la resolución de estos ejercicios, no solo fortalecerán su comprensión de los conceptos, sino que también desarrollarán una intuición práctica que es esencial para aplicar estas técnicas en el mundo real.
+
+Al final de este capítulo, habrán adquirido no solo un conocimiento profundo de los fundamentos de las redes neuronales, sino también la experiencia práctica necesaria para implementarlos en sus propios proyectos. Este conocimiento y habilidad son esenciales para cualquier aspirante a científico de datos, ingeniero de software o investigador en el campo de la inteligencia artificial.

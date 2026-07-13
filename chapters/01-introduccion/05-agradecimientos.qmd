@@ -1,0 +1,3 @@
+# Agradecimientos
+
+Agradecimientos a Saulo Gante, Jazmin Cruz, Gerardo Alvarez y Sergio Garrido por participar en la resolución y revisión de ejercicios. Y en general a todos mis alumnos de la materia de redes neuronales y aprendizaje profundo que con sus dudas y comentarios han ayudado a fortalecer este documento.

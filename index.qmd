@@ -1,0 +1,24 @@
+---
+title: "Introducción a las redes neuronales"
+---
+
+# Bienvenida {.unnumbered}
+
+**Introducción a las redes neuronales** es una guía para estudiantes de licenciatura que quieren entender los fundamentos de las redes neuronales con teoría, ejercicios matemáticos e implementaciones en Python.
+
+::: {.callout-note}
+## Empezar a leer
+
+Continúa con la [bienvenida](chapters/01-introduccion/01-bienvenida.qmd) o usa el menú lateral para navegar sección a sección.
+:::
+
+## Contenido de esta edición
+
+1. **Introducción** — bienvenida, ejercicios y organización del libro  
+2. **Preliminares** — bases matemáticas para redes neuronales  
+3. **Fundamentos** — perceptrón, activaciones y redes multicapa  
+4. **Aprendizaje** — entrenamiento y backpropagation  
+
+## Licencia
+
+Creative Commons Atribución-NoComercial 4.0 Internacional ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)).

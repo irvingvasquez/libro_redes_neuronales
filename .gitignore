@@ -1,0 +1,9 @@
+_book/
+.cache/
+.convert_tmp/
+.quarto/
+book-latex/
+**/.DS_Store
+*.html.bak
+
+/.quarto/

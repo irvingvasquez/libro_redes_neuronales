@@ -1,0 +1,71 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Introducción a las redes neuronales"
+  author:
+    - name: "Juan Irving Vasquez"
+      url: https://jivg.org
+      affiliation: "Instituto Politécnico Nacional"
+  date: today
+  chapters:
+    - index.qmd
+    - about.qmd
+    - part: "Introducción"
+      chapters:
+        - chapters/01-introduccion/01-bienvenida.qmd
+        - chapters/01-introduccion/02-acerca-de-los-ejercicios.qmd
+        - chapters/01-introduccion/03-los-programas.qmd
+        - chapters/01-introduccion/04-acerca-del-autor.qmd
+        - chapters/01-introduccion/05-agradecimientos.qmd
+    - part: "Preliminares"
+      chapters:
+        - chapters/02-preliminares/01-introduccion.qmd
+        - chapters/02-preliminares/02-programacion-en-python.qmd
+        - chapters/02-preliminares/03-algebra-lineal.qmd
+        - chapters/02-preliminares/04-calculo.qmd
+        - chapters/02-preliminares/05-probabilidad-y-estadistica.qmd
+        - chapters/02-preliminares/06-aprendizaje-automatico.qmd
+        - chapters/02-preliminares/07-estructuras-de-datos.qmd
+        - chapters/02-preliminares/08-optimizacion.qmd
+        - chapters/02-preliminares/09-descenso-por-gradiente.qmd
+    - part: "Redes neuronales fundamentales"
+      chapters:
+        - chapters/03-fundamentos/01-introduccion.qmd
+        - chapters/03-fundamentos/02-modelo-mcculloch-y-pitts.qmd
+        - chapters/03-fundamentos/03-el-perceptron.qmd
+        - chapters/03-fundamentos/04-neurona-artificial-moderna.qmd
+        - chapters/03-fundamentos/05-redes-neuronales-de-varias-salidas.qmd
+        - chapters/03-fundamentos/06-redes-neuronales-multicapa.qmd
+        - chapters/03-fundamentos/07-acordeon-de-redes-fundamentales.qmd
+    - part: "Aprendizaje"
+      chapters:
+        - chapters/04-aprendizaje/01-introduccion.qmd
+        - chapters/04-aprendizaje/02-regla-de-aprendizaje-del-perceptron.qmd
+        - chapters/04-aprendizaje/03-descenso-por-gradiente.qmd
+        - chapters/04-aprendizaje/04-retropropagacion.qmd
+        - chapters/04-aprendizaje/05-acordeon-de-aprendizaje.qmd
+  page-navigation: true
+  sidebar:
+    style: "docked"
+    search: true
+    collapse-level: 2
+  favicon: images/intro/robotbook.png
+
+bibliography: references.bib
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    lang: es
+    css: styles.css
+    html-math-method: mathjax
+    link-external-newwindow: true
+    code-copy: true
+    code-overflow: wrap
+
+lang: es

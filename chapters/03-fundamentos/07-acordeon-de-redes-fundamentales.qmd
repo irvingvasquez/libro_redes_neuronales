@@ -1,0 +1,87 @@
+# Acordeón de redes fundamentales
+
+**Definiciones:**
+Forma canónica de la combinación lineal: $$
+
+h = W \cdot X + b = w_1 \cdot x_2 + \dots w_n \cdot x_n + b$$ **Arquitecturas:**
+Modelo McCulloch & Pitts: $$
+
+C(E,I,u): \mathbb{B}^n \times \mathbb{B}^m \times \mathbb{Z} \rightarrow \mathbb{B}$$
+
+Perceptron de Rosenblatt: $$
+
+f(X): \mathbb{R}^n\rightarrow \mathbb{B}$$
+
+Neurona artificial moderna: $$
+
+f(X): \mathbb{R}^n \rightarrow \mathbb{R}$$
+
+Cálculo de la neurona artificial: $$
+
+\hat{y} = f(WX+b)$$
+
+Red simple de múltiples salidas: $$
+
+f(X): \mathbb{R}^n \rightarrow \mathbb{R}^m$$
+
+Red multicapa: $$
+
+\hat{y} = f^{(L)}(f^{(L-1)}(\dots f^{(1)}(X) \dots ))$$
+
+Cada capa $i$ se compone de:
+
+- Pesos, $$
+
+W_i = \begin{bmatrix}
+          w_{1,1} & \dots & w_{1,n}
+          \
+          \vdots & \ddots & \vdots
+          \
+          w_{m,1} & \dots & w_{m,n}
+          \
+      \end{bmatrix}$$
+
+
+- Sesgos, $$
+
+B_i = [b_1, \dots, b_n]$$
+
+- Función de activación, $f_i(H_i=A_{i-1}W_i+B_i)$.
+
+Cantidad de parámetros de un perceptrón: $$
+
+|\theta| = (m + 1) n,$$
+
+donde $m$ es la cantidad de entradas y $n$ la cantidad de salidas.
+
+**Funciones de activación:**
+Lineal. Para regresión; permite el descenso por gradiente. $$
+
+f_{linear}(h) = h$$
+
+Escalón. Clasificación; se entrena con regla de Rosenblatt. $$
+
+f_{step}(h) = \begin{cases}
+
+0 & \text{if } h < 0 \
+1 & \text{if } h \geq 0
+
+\end{cases}$$
+
+Sigmoide. Clasificación logística. Permite descenso. $$
+
+f_{sigmoid}(h) = \frac{1}{1+e^{-h}}$$
+
+Tangente hiperbólica. Suele funcionar mejor que sigmoide. $$
+
+f_{tanh}(h) = \frac{e^h - e^{-h}}{e^h + e^{-h}}$$
+
+Rectified Linear Unit (ReLU). Agiliza el entrenamiento en redes profundas. $$
+
+f_{relu}(h) = \max(0,h)$$
+
+Leaky ReLU: Una variante para evitar el problema de las "neuronas muertas" (cuando $h < 0$). $$
+
+f_{lrelu}(h) = \max(\alpha h, h) \quad \text{donde } \alpha \approx 0.01$$
+
+[^1]: El tamaño de la matriz de pesos es dado por el numero de entradas $m$ y el numero de neuronas siguientes a las que se conecta $n$, así la matriz de pesos tendrá dimensiones $m \times n$

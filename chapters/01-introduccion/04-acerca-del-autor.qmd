@@ -1,0 +1,5 @@
+# Acerca del autor
+
+[Juan Irving Vasquez](https://jivg.org) recibió los grados de maestría en ciencias y doctorado en ciencias por el Instituto Nacional de Astrofísica Óptica y Electrónica (INAOE) en 2009 y 2014 respectivamente. De 2016 a 2021 fue investigador del programa cátedras CONACYT. Desde 2021 es profesor titular en el Instituto Politécnico Nacional. Su producción científica incluye diversas publicaciones en revistas arbitradas y congresos internacionales, así como desarrollos tecnológicos aplicados a la industria. Sus intereses actuales de investigación incluyen visión computacional basada en aprendizaje, robótica móvil, planificación de movimientos así como sus aplicaciones a vehículos autónomos. Desde 2017 ha sido reconocido como investigador nacional por parte del CONACYT, actualmente en nivel 1.
+
+Sitio web: [jivg.org](https://jivg.org)
